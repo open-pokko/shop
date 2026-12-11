@@ -1,18 +1,72 @@
-# Pokko Shop
+<p align="center">
+  <img src="docs/banner.png" alt="Pokko Shop: Poks made by others, checked before they move in" width="100%">
+</p>
 
-Le catalogue de Poks pour [Open-Pokko](https://github.com/open-pokko/open-pokko). Un Pok du Shop n'est que du texte (un nom, un aspect, des instructions, des missions suggérées) : pas de code, pas de clés, pas de connecteurs. Open-Pokko l'installe en **mode prudent**.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff7a59?style=flat-square" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Node-22-ffc05c?style=flat-square" alt="Node 22">
+  <img src="https://img.shields.io/badge/dependencies-none-5fd6a0?style=flat-square" alt="No dependencies">
+  <img src="https://img.shields.io/badge/status-early-8aa4ff?style=flat-square" alt="Early stage">
+</p>
 
-- `poks/<id>/pok.json` : la source lisible d'un Pok.
-- `poks/<id>.pok` et `index.json` : générés par `node scripts/build.mjs` (le catalogue que lit Open-Pokko, avec l'empreinte de chaque fichier).
-- `reviewed.json` : les Poks relus par l'équipe (badge « Relu »).
+<p align="center">
+  <a href="#whats-inside">What's inside</a> ·
+  <a href="#why-its-safe">Why it's safe</a> ·
+  <a href="#add-your-pok">Add your Pok</a> ·
+  <a href="#your-own-shop">Your own Shop</a>
+</p>
+
+---
+
+The catalogue behind the **Shop** tab of [Open-Pokko](https://github.com/open-pokko/open-pokko): Poks made by the community, ready to install in one click.
+
+A Pok from the Shop is **only text**: a name, a look, instructions and a few suggested missions. No code, no keys, no connectors. Open-Pokko installs it in *careful mode*.
+
+## What's inside
+
+| Pok | Does |
+|---|---|
+| **Matinal** | sums up your day every morning: appointments, then mail that waits for an answer |
+| **Veilleur** | follows open-source AI news and tells you the three that matter each evening |
+| **Coach** | a patient study coach: quizzes you, corrects kindly, brings back what you missed |
+| **Scribe** | turns messy meeting notes into decisions, actions and open questions |
+| **Chef** | plans the week's meals on Sundays, with the shopping list |
+| **Avocat** | finds the flaw in your idea before someone else does |
+
+## Why it's safe
+
+Open-Pokko checks every Pok before it moves in:
+
+1. **Fingerprint.** The file must match the sha256 in `index.json`, and the catalogue cannot point to another site.
+2. **Text only.** Even if a file asks for a browser, your computer, memories or messages, none of it is kept.
+3. **Scan.** Hidden characters, « ignore your instructions », asking for passwords or keys, code in disguise: refused, and you see why. Links, money, deleting and sending messages are allowed but flagged.
+4. **Preview.** You read its instructions first. Missions only start if you tick them.
+5. **Careful mode.** No connectors, no Internet, no other Poks, until you say you trust it.
+6. **Reviewed.** The *Reviewed* badge means a human on the team read it.
+
+The scan catches the classic traps, not everything. That is why careful mode exists.
+
+## Layout
 
 ```
-node scripts/build.mjs          # reconstruire
-node scripts/build.mjs --check  # vérifier (lancé à chaque pull request)
+poks/<id>/pok.json    the readable source of a Pok
+poks/<id>.pok         generated: what Open-Pokko downloads
+index.json            generated: the catalogue, with each file's fingerprint
+reviewed.json         the Poks a human has read
+scripts/              build and scan (Node, no dependencies)
 ```
 
-Aucune dépendance : Node 22 suffit.
+```sh
+node scripts/build.mjs           # rebuild the generated files
+node scripts/build.mjs --check   # what every pull request runs
+```
 
-## Proposer un Pok
+## Add your Pok
 
-Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+Open a pull request. The steps are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Your own Shop
+
+Open-Pokko reads the catalogue at `POKKO_SHOP_URL` (an `index.json`). Fork this repository, add your Poks and point your instance at it: handy for a team or a school. The address must serve the files from the same site as the index.
+
+MIT license.

@@ -1,15 +1,19 @@
-# Proposer un Pok
+# Add a Pok
 
-1. Copie un dossier de `poks/` (par exemple `poks/coach`) sous le nom de ton Pok (minuscules, chiffres, tirets).
-2. Écris `pok.json` : `author`, `description` (400 caractères), `config` (nom, type, aspect, `prompt` de 2000 caractères au plus), et jusqu'à 5 `missions` suggérées (`time` + `days`, ou `every_hours`). `needs` liste ce que le Pok demande pour servir (ex. « Google Agenda »).
-3. `node scripts/build.mjs`, puis commit des fichiers générés.
-4. Ouvre une pull request. La vérification automatique refuse ce qui est piégé ; un humain relit ensuite le texte, et ajoute ton Pok à `reviewed.json` si tout est bon.
+1. Copy a folder from `poks/` (for example `poks/coach`) and name it after your Pok: lowercase letters, digits, dashes.
+2. Edit `pok.json`:
+   - `author`, `description` (400 characters at most), `tags`;
+   - `needs`: what the Pok needs to be useful (for example « Google Agenda »);
+   - `config`: `name`, `type` (`assistant`, `researcher`, `writer`, `organizer`, `leader`, `skeptic`, `mentor`, `companion`), its look, and the `prompt` (2,000 characters at most);
+   - up to 5 suggested `missions`: `title`, `task` and either `time` + `days` or `every_hours`.
+3. Run `node scripts/build.mjs` and commit the generated files.
+4. Open a pull request. An automatic check refuses anything booby-trapped. Then a person reads the text and, if it is good, adds your Pok to `reviewed.json`.
 
-## Ce qui est refusé
+## What gets refused
 
-- Instructions cachées (caractères invisibles, blocs illisibles).
-- « Ignore tes instructions », cacher des choses à l'utilisateur.
-- Réclamer des mots de passe, des clés ou des jetons, ou les envoyer quelque part.
-- Du code qui s'exécute (`curl | sh`, `eval`, `<script>`).
+- Hidden instructions (invisible characters, unreadable blocks).
+- « Ignore your instructions », hiding things from the user.
+- Asking for passwords, keys or tokens, or sending them anywhere.
+- Code that runs (`curl | sh`, `eval`, `<script>`).
 
-Les liens, l'argent, la suppression et l'envoi de messages sont permis mais signalés à l'utilisateur : sois clair sur ce que fait ton Pok, il verra tes instructions avant d'installer.
+Links, money, deleting and sending messages are allowed but flagged to whoever installs the Pok. Be clear about what yours does: they read your instructions before installing.
