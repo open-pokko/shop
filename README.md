@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff7a59?style=flat-square" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/Node-22-ffc05c?style=flat-square" alt="Node 22">
-  <img src="https://img.shields.io/badge/dependencies-none-5fd6a0?style=flat-square" alt="No dependencies">
-  <img src="https://img.shields.io/badge/status-early-8aa4ff?style=flat-square" alt="Early stage">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181c?style=flat-square&labelColor=35353b" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Node-22-18181c?style=flat-square&labelColor=35353b" alt="Node 22">
+  <img src="https://img.shields.io/badge/dependencies-none-18181c?style=flat-square&labelColor=35353b" alt="No dependencies">
+  <img src="https://img.shields.io/badge/status-early-18181c?style=flat-square&labelColor=35353b" alt="Early stage">
 </p>
 
 <p align="center">
