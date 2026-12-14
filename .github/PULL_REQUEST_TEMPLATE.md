@@ -1,0 +1,11 @@
+## The Pok
+
+<!-- Who is it, and what is it good at? Or: what changes in an existing one? -->
+
+## Checklist
+
+- [ ] I ran `node scripts/build.mjs` and committed the generated files
+- [ ] I tried this Pok on my own instance
+- [ ] The description says plainly what it does: links, messages, money, deletion
+- [ ] The texts are mine, and I agree to publish them under the MIT license
+- [ ] It has an English version (`en`) if the rest is in French
