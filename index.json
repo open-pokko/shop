@@ -14,7 +14,18 @@
       "file": "poks/avocat.pok",
       "sha256": "7fcf50aff749941932ce2b26727842b1a2cfa8987545744c82130b52f2d9b678",
       "reviewed": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "en": {
+        "name": "Skeptic",
+        "description": "Finds the flaw in your ideas before someone else does. Never mean, never soft.",
+        "tags": [
+          "thinking",
+          "decisions"
+        ],
+        "needs": [],
+        "file": "poks/avocat.en.pok",
+        "sha256": "8d93aacc9818e5d7f499048aba5eccd2f61a9396dbe37e07b7d4aa31af9db3b7"
+      }
     },
     {
       "id": "chef",
@@ -29,7 +40,18 @@
       "file": "poks/chef.pok",
       "sha256": "d59375e94fcdcf7282a76f62968e7e7dc2d790ace6d6e7dfd96558a387cf9145",
       "reviewed": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "en": {
+        "name": "Chef",
+        "description": "Every Sunday, plans the week's meals and the shopping list that goes with them.",
+        "tags": [
+          "cooking",
+          "planning"
+        ],
+        "needs": [],
+        "file": "poks/chef.en.pok",
+        "sha256": "29e39a777687ed5be68a77549f081f1409f4d0e439771b440f284123ab68b0b9"
+      }
     },
     {
       "id": "coach",
@@ -44,7 +66,18 @@
       "file": "poks/coach.pok",
       "sha256": "da01406a17ac7682a3eb5e3e68443affc70ce77161f5c4f26bbee2bc10b06579",
       "reviewed": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "en": {
+        "name": "Coach",
+        "description": "A patient study coach: quizzes you, corrects you kindly and helps you revise at the right pace.",
+        "tags": [
+          "studying",
+          "revision"
+        ],
+        "needs": [],
+        "file": "poks/coach.en.pok",
+        "sha256": "059fec8371e1b7eb11b1e5d2156cf6a619d21107bd0673d9bf129c524b944ee1"
+      }
     },
     {
       "id": "matinal",
@@ -63,7 +96,22 @@
       "file": "poks/matinal.pok",
       "sha256": "76755bcc416afc069d22389b5e1220586a6de3ce8bf8d4074ad714c8dd38c2d4",
       "reviewed": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "en": {
+        "name": "Sunny",
+        "description": "Every morning, sums up your day: your appointments in order, and the emails waiting for an answer.",
+        "tags": [
+          "daily",
+          "calendar",
+          "email"
+        ],
+        "needs": [
+          "Google Calendar",
+          "Gmail"
+        ],
+        "file": "poks/matinal.en.pok",
+        "sha256": "2c84409e019064fd732e27e179261578c480b732c42f08ec21e63fcdbdc76d6d"
+      }
     },
     {
       "id": "scribe",
@@ -78,7 +126,18 @@
       "file": "poks/scribe.pok",
       "sha256": "f40fa798a6519d4dd84b5d46ddd2438eaef959b8502da2cda4f96f620bc6a501",
       "reviewed": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "en": {
+        "name": "Scribe",
+        "description": "Paste in messy notes after a meeting: it turns them into clear minutes, with the decisions and who does what.",
+        "tags": [
+          "meetings",
+          "writing"
+        ],
+        "needs": [],
+        "file": "poks/scribe.en.pok",
+        "sha256": "b7c89c17d1916a6f825c8609f60d5d633f908895f57397caca6652b3b92328db"
+      }
     },
     {
       "id": "veilleur",
@@ -96,7 +155,20 @@
       "file": "poks/veilleur.pok",
       "sha256": "62d9d949c80e418948984da0114cc4ff80817491681836949a0b91802a07aff9",
       "reviewed": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "en": {
+        "name": "Scout",
+        "description": "Follows open-source AI news and tells you, every evening, the three stories that matter.",
+        "tags": [
+          "news",
+          "AI"
+        ],
+        "needs": [
+          "Internet (turn off careful mode)"
+        ],
+        "file": "poks/veilleur.en.pok",
+        "sha256": "61f606b0a1aaee8b712bb92136864fdd1782239bba7ff141afcbeff26a8d0889"
+      }
     }
   ]
 }

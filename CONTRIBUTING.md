@@ -5,7 +5,8 @@
    - `author`, `description` (400 characters at most), `tags`;
    - `needs`: what the Pok needs to be useful (for example « Google Agenda »);
    - `config`: `name`, `type` (`assistant`, `researcher`, `writer`, `organizer`, `leader`, `skeptic`, `mentor`, `companion`), its look, and the `prompt` (2,000 characters at most);
-   - up to 5 suggested `missions`: `title`, `task` and either `time` + `days` or `every_hours`.
+   - up to 5 suggested `missions`: `title`, `task` and either `time` + `days` or `every_hours`;
+   - `en`, if the rest is in French: the same Pok in English (`name`, `description`, `tags`, `needs`, `prompt`, and the `title` and `task` of each mission). People see the one in their language.
 3. Run `node scripts/build.mjs` and commit the generated files.
 4. Open a pull request. An automatic check refuses anything booby-trapped. Then a person reads the text and, if it is good, adds your Pok to `reviewed.json`.
 

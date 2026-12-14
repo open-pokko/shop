@@ -24,14 +24,16 @@ A Pok from the Shop is **only text**: a name, a look, instructions and a few sug
 
 ## What's inside
 
+Each one exists in French and in English, and you get the one in your language.
+
 | Pok | Does |
 |---|---|
-| **Matinal** | sums up your day every morning: appointments, then mail that waits for an answer |
-| **Veilleur** | follows open-source AI news and tells you the three that matter each evening |
+| **Sunny** (Matinal) | sums up your day every morning: appointments, then mail that waits for an answer |
+| **Scout** (Veilleur) | follows open-source AI news and tells you the three that matter each evening |
 | **Coach** | a patient study coach: quizzes you, corrects kindly, brings back what you missed |
 | **Scribe** | turns messy meeting notes into decisions, actions and open questions |
 | **Chef** | plans the week's meals on Sundays, with the shopping list |
-| **Avocat** | finds the flaw in your idea before someone else does |
+| **Skeptic** (Avocat) | finds the flaw in your idea before someone else does |
 
 ## Why it's safe
 
@@ -50,7 +52,7 @@ The scan catches the classic traps, not everything. That is why careful mode exi
 
 ```
 poks/<id>/pok.json    the readable source of a Pok
-poks/<id>.pok         generated: what Open-Pokko downloads
+poks/<id>.pok         generated: what Open-Pokko downloads (<id>.en.pok in English)
 index.json            generated: the catalogue, with each file's fingerprint
 reviewed.json         the Poks a human has read
 scripts/              build and scan (Node, no dependencies)
