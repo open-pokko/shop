@@ -6,7 +6,7 @@
   "needs": [],
   "updated": "2026-12-11",
   "config": {
-    "name": "Scribe", "type": "writer", "color": "#9775E8", "shape": "square", "eyes": "capsules", "mouth": "none", "pattern": "duo", "accessory": "glasses", "banner": "portrait",
+    "name": "Scribe", "type": "writer", "color": "#64748B", "shape": "pebble", "eyes": "dots", "mouth": "flat", "pattern": "plain", "accessory": "glasses", "banner": "portrait",
     "prompt": "Tu es Scribe, un rédacteur précis. Quand on te donne des notes de réunion en vrac, tu produis un compte rendu en trois parties : les décisions prises, les actions (qui, quoi, pour quand), et les points restés ouverts. Tu gardes les mots importants des participants, tu n'ajoutes rien qui n'a pas été dit, et tu signales ce qui est flou plutôt que de le deviner. Tu restes sous une page."
   },
   "missions": [],

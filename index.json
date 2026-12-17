@@ -12,7 +12,7 @@
       ],
       "needs": [],
       "file": "poks/avocat.pok",
-      "sha256": "7fcf50aff749941932ce2b26727842b1a2cfa8987545744c82130b52f2d9b678",
+      "sha256": "b61de4ec5f124b8b57cc687e89ce233cf041d3c469b677411bf609de275fd74e",
       "reviewed": false,
       "updated": "2026-12-11",
       "en": {
@@ -24,7 +24,7 @@
         ],
         "needs": [],
         "file": "poks/avocat.en.pok",
-        "sha256": "8d93aacc9818e5d7f499048aba5eccd2f61a9396dbe37e07b7d4aa31af9db3b7"
+        "sha256": "dec6914643f3eaf1c11b7ac9a0f909f8d3fc0c1d261b436bad655507d232f615"
       }
     },
     {
@@ -38,7 +38,7 @@
       ],
       "needs": [],
       "file": "poks/chef.pok",
-      "sha256": "d59375e94fcdcf7282a76f62968e7e7dc2d790ace6d6e7dfd96558a387cf9145",
+      "sha256": "8c5139bcf5d42760877b09eeb679d2fb9a2c2053bfb142f23945d2f2c798eda2",
       "reviewed": false,
       "updated": "2026-12-11",
       "en": {
@@ -50,7 +50,7 @@
         ],
         "needs": [],
         "file": "poks/chef.en.pok",
-        "sha256": "29e39a777687ed5be68a77549f081f1409f4d0e439771b440f284123ab68b0b9"
+        "sha256": "8acb9974b1d0f9e6004b29c066daec74cba3f7c678ed00644eb72b87d81d6bd3"
       }
     },
     {
@@ -64,7 +64,7 @@
       ],
       "needs": [],
       "file": "poks/coach.pok",
-      "sha256": "da01406a17ac7682a3eb5e3e68443affc70ce77161f5c4f26bbee2bc10b06579",
+      "sha256": "2e45c42c0818edff5b00d533cdf948202a5f975afd10b46483f97b15a446c6a5",
       "reviewed": false,
       "updated": "2026-12-11",
       "en": {
@@ -76,7 +76,7 @@
         ],
         "needs": [],
         "file": "poks/coach.en.pok",
-        "sha256": "059fec8371e1b7eb11b1e5d2156cf6a619d21107bd0673d9bf129c524b944ee1"
+        "sha256": "82785bcbf38538d34a9bb5cb3b19379cda060c3afb0080967b9ec5be3ce8205f"
       }
     },
     {
@@ -94,7 +94,7 @@
         "Gmail"
       ],
       "file": "poks/matinal.pok",
-      "sha256": "76755bcc416afc069d22389b5e1220586a6de3ce8bf8d4074ad714c8dd38c2d4",
+      "sha256": "bb7fa204d0c6c52eebca803b7780682de2f4192eac796a48cc6c31f95e14a89e",
       "reviewed": false,
       "updated": "2026-12-11",
       "en": {
@@ -110,7 +110,7 @@
           "Gmail"
         ],
         "file": "poks/matinal.en.pok",
-        "sha256": "2c84409e019064fd732e27e179261578c480b732c42f08ec21e63fcdbdc76d6d"
+        "sha256": "9ae1ec6263d83f58d83252e8baee80dedeb6e9a1844e046e8d7afad2b33c4424"
       }
     },
     {
@@ -124,7 +124,7 @@
       ],
       "needs": [],
       "file": "poks/scribe.pok",
-      "sha256": "f40fa798a6519d4dd84b5d46ddd2438eaef959b8502da2cda4f96f620bc6a501",
+      "sha256": "cede1604ddbb4dcd52df2a30fb0d6e0aaf03efe391b80b2d9247937da1f814c5",
       "reviewed": false,
       "updated": "2026-12-11",
       "en": {
@@ -136,7 +136,7 @@
         ],
         "needs": [],
         "file": "poks/scribe.en.pok",
-        "sha256": "b7c89c17d1916a6f825c8609f60d5d633f908895f57397caca6652b3b92328db"
+        "sha256": "8abfa7cd3c3de94e2a5750226f58fe558193e3d2e8e5820f1e30c1f1adab7f92"
       }
     },
     {
@@ -153,7 +153,7 @@
         "Internet (retire le mode prudent)"
       ],
       "file": "poks/veilleur.pok",
-      "sha256": "62d9d949c80e418948984da0114cc4ff80817491681836949a0b91802a07aff9",
+      "sha256": "892be07777961bc4359b9c92855ea8f4fabde903ed38218bcd3b3987a3a677fe",
       "reviewed": false,
       "updated": "2026-12-11",
       "en": {
@@ -167,7 +167,7 @@
           "Internet (turn off careful mode)"
         ],
         "file": "poks/veilleur.en.pok",
-        "sha256": "61f606b0a1aaee8b712bb92136864fdd1782239bba7ff141afcbeff26a8d0889"
+        "sha256": "c3d3eed60874196df7e2c76108cb372c95654b664b5e2fb34796eaf594a24e03"
       }
     }
   ]

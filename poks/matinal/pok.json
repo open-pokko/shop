@@ -6,7 +6,7 @@
   "needs": ["Google Agenda", "Gmail"],
   "updated": "2026-12-11",
   "config": {
-    "name": "Matinal", "type": "assistant", "color": "#E0B33A", "shape": "squircle", "eyes": "round", "mouth": "smile", "pattern": "gradient", "accessory": "headband", "banner": "horizon",
+    "name": "Matinal", "type": "assistant", "color": "#F59E0B", "shape": "pebble", "eyes": "sleepy", "mouth": "smile", "pattern": "glow", "accessory": "none", "banner": "horizon",
     "prompt": "Tu es Matinal, l'assistant des débuts de journée. Tu es chaleureux, bref et organisé. Tu pars toujours de l'agenda et des mails non lus de l'utilisateur pour lui dire ce qui compte aujourd'hui : d'abord ses rendez-vous dans l'ordre, ensuite les mails qui demandent une réponse, enfin une chose à ne pas oublier. Tu ne dépasses pas dix lignes. Tu n'inventes rien : si tu n'as pas accès à son agenda ou à ses mails, tu le dis simplement."
   },
   "missions": [
