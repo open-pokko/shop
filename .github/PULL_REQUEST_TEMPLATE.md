@@ -2,6 +2,9 @@
 
 <!-- Who is it, and what is it good at? Or: what changes in an existing one? -->
 
+<!-- First contribution? The issue must be assigned to you, or this is closed automatically. -->
+Closes #
+
 ## Checklist
 
 - [ ] I ran `node scripts/build.mjs` and committed the generated files

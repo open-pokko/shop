@@ -1,5 +1,7 @@
 # Add a Pok
 
+First time here? [Open an issue](https://github.com/open-pokko/shop/issues) that presents your Pok, and wait for a maintainer to assign it to you: [why](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md#your-first-contribution). Without that, your pull request is closed automatically.
+
 1. Copy a folder from `poks/` (for example `poks/coach`) and name it after your Pok: lowercase letters, digits, dashes.
 2. Edit `pok.json`:
    - `author`, `description` (400 characters at most), `tags`;
@@ -8,7 +10,7 @@
    - up to 5 suggested `missions`: `title`, `task` and either `time` + `days` or `every_hours`;
    - `en`, if the rest is in French: the same Pok in English (`name`, `description`, `tags`, `needs`, `prompt`, and the `title` and `task` of each mission). People see the one in their language.
 3. Run `node scripts/build.mjs` and commit the generated files.
-4. Open a pull request. An automatic check refuses anything booby-trapped. Then a person reads the text and, if it is good, adds your Pok to `reviewed.json`.
+4. Open a pull request, with `Closes #<issue>` in its description. An automatic check refuses anything booby-trapped. Then a person reads the text and, if it is good, adds your Pok to `reviewed.json`.
 
 ## What gets refused
 
