@@ -1,6 +1,6 @@
 # Add a Pok
 
-First time here? [Open an issue](https://github.com/open-pokko/shop/issues) that presents your Pok, and wait for a maintainer to assign it to you: [why](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md#your-first-contribution). Without that, your pull request is closed automatically.
+First time here? [Being on our Discord is required](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md#your-first-contribution): present your Pok there, then open an [issue](https://github.com/open-pokko/shop/issues) and wait for a maintainer to assign it to you. Without that, your pull request is closed automatically.
 
 1. Copy a folder from `poks/` (for example `poks/coach`) and name it after your Pok: lowercase letters, digits, dashes.
 2. Edit `pok.json`:
