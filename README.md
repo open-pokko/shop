@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181c?style=flat-square&labelColor=35353b" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-18181c?style=flat-square&labelColor=35353b" alt="MITNC-1.0 license"></a>
   <img src="https://img.shields.io/badge/Node-22-18181c?style=flat-square&labelColor=35353b" alt="Node 22">
   <img src="https://img.shields.io/badge/dependencies-none-18181c?style=flat-square&labelColor=35353b" alt="No dependencies">
   <img src="https://img.shields.io/badge/status-early-18181c?style=flat-square&labelColor=35353b" alt="Early stage">
@@ -71,4 +71,4 @@ Open a pull request. The steps are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Open-Pokko reads the catalogue at `POKKO_SHOP_URL` (an `index.json`). Fork this repository, add your Poks and point your instance at it: handy for a team or a school. The address must serve the files from the same site as the index.
 
-MIT license.
+[MITNC-1.0](LICENSE): MIT-style terms for everyone except Anthropic, PBC. It is source-available, not an OSI-approved open source license. Third-party code keeps its own license, and versions published before this change stay under MIT.
